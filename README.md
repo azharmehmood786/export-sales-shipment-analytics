@@ -129,3 +129,47 @@ export-sales-shipment-analytics/
 ## Project Outcome
 
 The project provides a structured SQLite star schema, data quality validation, and a monthly export summary to support export performance analysis and reporting.
+## 📊 Looker Studio Dashboard
+
+**Project:** Indus Weaves Exports – Export Performance Management Dashboard
+
+### Live Dashboard
+
+[View Interactive Dashboard](https://datastudio.google.com/reporting/ea97445e-fe01-4ef1-adb6-0b237d8ec1ef)
+
+### Dashboard Features
+
+The dashboard provides an interactive view of export performance through the following KPIs:
+
+1. **Total Export Volume** – Total quantity of exported products.
+2. **Average Order Value (AOV)** – Average value of export orders.
+3. **On-Time Shipment Rate** – Percentage of shipments delivered on or before the promised shipping date.
+
+### Visualizations
+
+- Monthly Export Volume Trend (Line Chart)
+- Product Filter
+- Month Filter
+- Interactive KPI Scorecards
+
+### Data Source
+
+The dashboard uses the `monthly_export_summary.csv` file generated from the SQLite database.
+
+### Data Refresh Instructions
+
+1. Update the source data in the SQLite database.
+2. Run the monthly export summary SQL script.
+3. Export the updated summary as `monthly_export_summary.csv`.
+4. Update the CSV data in Google Sheets.
+5. Refresh the Looker Studio data source.
+
+### Tools Used
+
+- SQLite
+- SQL
+- Python
+- Jupyter Notebook
+- Google Sheets
+- Looker Studio
+- GitHub
